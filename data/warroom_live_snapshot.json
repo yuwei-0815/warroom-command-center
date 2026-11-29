@@ -2,7 +2,7 @@
   "ok": true,
   "version": "S1版",
   "latestDate": "2026-11-29",
-  "syncedAt": "2026-11-30 00:06:40",
+  "syncedAt": "2026-11-30 00:17:57",
   "laborSummaryByProject": {
     "R2": {
       "project": "桃園市八德區仁德國民小學新建校舍工程(第二期)",
@@ -989,7 +989,7 @@
       "note": "今日施作：待今日 15:00 回報明日範圍｜明日預計(0人)：待今日 15:00 回報明日範圍"
     }
   ],
-  "driveFingerprint": "iHqb5cu-3GMFAioDiH",
+  "driveFingerprint": "kRRe8fmiuDqfdRFPSL",
   "excelDriveFileId": "1sJiy0wDJAyDqJzBD39AX2PTbBiUWJNySX22APzI_7s8",
   "sourceRegistry": {
     "gongwuyunUrl": "https://docs.google.com/spreadsheets/d/1sJiy0wDJAyDqJzBD39AX2PTbBiUWJNySX22APzI_7s8/edit",
@@ -4954,7 +4954,7 @@
       "cronExpressionUtc": "0 16 * * *",
       "triggerFunctionName": "cron2400FourWayBoqReconcileAndSync_S3",
       "last2400SyncedAt": "2026-11-29 06:05:38",
-      "lastRealtimeVerifiedAt": "2026-11-30 00:07:04",
+      "lastRealtimeVerifiedAt": "2026-11-30 00:18:27",
       "nextScheduledSync": "2026-11-30 24:00:00"
     },
     "summaryCounts": {
