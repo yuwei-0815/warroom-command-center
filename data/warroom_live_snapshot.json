@@ -2,7 +2,7 @@
   "ok": true,
   "version": "S3.5版_FAST_REALTIME_SYNC",
   "driveFingerprint": "S35F_ef23d138",
-  "syncedAt": "2026-11-29 11:11:03",
+  "syncedAt": "2026-11-29 11:34:40",
   "latestDate": "2026-11-29",
   "excelDriveFileId": "1sJiy0wDJAyDqJzBD39AX2PTbBiUWJNySX22APzI_7s8",
   "d11Summary": {
@@ -19941,7 +19941,7 @@
   },
   "dynamicSyncMetaS75": {
     "isDynamicS75": true,
-    "computedAt": "2026-11-29 11:11:40",
+    "computedAt": "2026-11-29 11:35:06",
     "d11LiveScanned": true,
     "c10LiveScanned": true,
     "boqSheetLiveRead": true,
