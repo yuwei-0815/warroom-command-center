@@ -1,8 +1,8 @@
 {
   "ok": true,
   "version": "S3.5版_FAST_REALTIME_SYNC",
-  "driveFingerprint": "S35F_74d0d0b0",
-  "syncedAt": "2026-11-29 10:13:40",
+  "driveFingerprint": "S35F_c5e83344",
+  "syncedAt": "2026-11-29 11:00:22",
   "latestDate": "2026-11-29",
   "excelDriveFileId": "1sJiy0wDJAyDqJzBD39AX2PTbBiUWJNySX22APzI_7s8",
   "d11Summary": {
@@ -27,14 +27,14 @@
     },
     "photoAppendixExcludedCount": 1
   },
-  "ncrInProgress": 0,
+  "ncrInProgress": 1,
   "ncrClosed": 19,
-  "ncrClosureRate": 100,
+  "ncrClosureRate": 95,
   "ncrSummary": {
-    "ncrTotal": 19,
+    "ncrTotal": 20,
     "ncrClosed": 19,
-    "ncrInProgress": 0,
-    "ncrClosureRate": 100,
+    "ncrInProgress": 1,
+    "ncrClosureRate": 95,
     "latestNcrNo": "NCR-019",
     "inProgressNumbers": [
       "#019"
@@ -19594,14 +19594,14 @@
       "rules": [
         "符合勞安標準（無勞安缺失）"
       ],
-      "workerCount": 3,
-      "toolboxWorkers": 3,
+      "workerCount": 2,
+      "toolboxWorkers": 2,
       "report1500Workers": null,
-      "photoBreakdown": "[1, 1, 1]",
+      "photoBreakdown": "[1, 1]",
       "tomorrowPredictedWorkers": 0,
       "tomorrowScope": "",
-      "workerTrades": "水電 3人 (工具箱點名 [1, 1, 1] 共3張｜標準回報：115.11.29 水電 *3)",
-      "badgeText": "晴 0mm・水電3人",
+      "workerTrades": "水電 2人 (工具箱點名 [1, 1] 共2張｜標準回報：115.11.29 水電 *2)",
+      "badgeText": "晴 0mm・水電2人",
       "note": "今日施作：1F補線 2F 3F 排水管打鑿配管 3F ACP修繕 3F查管路及修改敗管",
       "__fromLiveCloudDb": true,
       "__isAutoRolloverToday": false
@@ -19920,10 +19920,10 @@
       "project": "桃園市八德區仁德國民小學新建校舍工程(第二期)",
       "latestDate": "2026-11-29",
       "latestRocDate": "115.11.29",
-      "todayWorkers": 3,
-      "toolboxWorkers": 3,
+      "todayWorkers": 2,
+      "toolboxWorkers": 2,
       "report1500Workers": null,
-      "photoBreakdown": "[1, 1, 1]",
+      "photoBreakdown": "[1, 1]",
       "lastVerifiedDate": "2026-11-28",
       "lastVerifiedRocDate": "115.11.28",
       "lastVerifiedWorkers": 7,
@@ -19931,9 +19931,9 @@
       "tomorrowWorkScope": "",
       "todayWorkScope": "1F補線 2F 3F 排水管打鑿配管 3F ACP修繕 3F查管路及修改敗管",
       "todayBadgeText": "今日點名已同步",
-      "todayTradeTag": "水電 *3 ([1, 1, 1])",
-      "cumulativeWorkers": 313,
-      "currentMonthWorkers": 284,
+      "todayTradeTag": "水電 *2 ([1, 1])",
+      "cumulativeWorkers": 312,
+      "currentMonthWorkers": 283,
       "currentMonthDays": 29,
       "workDaysCount": 32,
       "dailyAvgWorkers": 9.8
@@ -19941,7 +19941,7 @@
   },
   "dynamicSyncMetaS75": {
     "isDynamicS75": true,
-    "computedAt": "2026-11-29 10:13:50",
+    "computedAt": "2026-11-29 11:00:34",
     "d11LiveScanned": true,
     "c10LiveScanned": true,
     "boqSheetLiveRead": true,
