@@ -2,7 +2,7 @@
   "ok": true,
   "version": "S1版",
   "latestDate": "2026-11-30",
-  "syncedAt": "2026-12-01 00:14:46",
+  "syncedAt": "2026-12-01 06:07:45",
   "laborSummaryByProject": {
     "R2": {
       "project": "桃園市八德區仁德國民小學新建校舍工程(第二期)",
@@ -1019,7 +1019,7 @@
       "note": "今日施作：待今日 15:00 回報明日範圍｜明日預計(10人)：3F廁所給水配管、1-2F管道間配管及補線、4F消防及電氣拉線 、外牆外氣罩位置核對"
     }
   ],
-  "driveFingerprint": "OFjD-sCYhOVXx34dr0",
+  "driveFingerprint": "E1dLmFcD6IOHvZrKcJ",
   "excelDriveFileId": "1sJiy0wDJAyDqJzBD39AX2PTbBiUWJNySX22APzI_7s8",
   "sourceRegistry": {
     "gongwuyunUrl": "https://docs.google.com/spreadsheets/d/1sJiy0wDJAyDqJzBD39AX2PTbBiUWJNySX22APzI_7s8/edit",
@@ -4983,8 +4983,8 @@
       "cronExpressionTaipei": "0 0 * * * (每日 24:00 / 00:00 Asia/Taipei)",
       "cronExpressionUtc": "0 16 * * *",
       "triggerFunctionName": "cron2400FourWayBoqReconcileAndSync_S3",
-      "last2400SyncedAt": "2026-11-30 06:05:41",
-      "lastRealtimeVerifiedAt": "2026-12-01 00:15:26",
+      "last2400SyncedAt": "2026-12-01 06:05:53",
+      "lastRealtimeVerifiedAt": "2026-12-01 06:08:08",
       "nextScheduledSync": "2026-12-01 24:00:00"
     },
     "summaryCounts": {
