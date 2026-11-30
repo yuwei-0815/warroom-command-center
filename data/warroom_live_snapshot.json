@@ -1,31 +1,31 @@
 {
   "ok": true,
   "version": "S1版",
-  "latestDate": "2026-11-29",
-  "syncedAt": "2026-11-30 06:07:44",
+  "latestDate": "2026-11-30",
+  "syncedAt": "2026-12-01 00:03:55",
   "laborSummaryByProject": {
     "R2": {
       "project": "桃園市八德區仁德國民小學新建校舍工程(第二期)",
-      "latestDate": "2026-11-29",
-      "latestRocDate": "115.11.29",
-      "todayWorkers": 2,
-      "toolboxWorkers": 2,
-      "report1500Workers": null,
-      "photoBreakdown": "[1, 1]",
-      "tomorrowPredictedWorkers": 0,
-      "tomorrowWorkScope": "待今日 15:00 回報明日範圍",
-      "todayWorkScope": "待今日 15:00 回報明日範圍｜明日預計(0人)：待今日 15:00 回報明日範圍",
-      "todayBadgeText": "工具箱點名已同步",
-      "todayTradeTag": "水電 *2 ([1, 1])",
-      "todaySubText": "115.11.29 15:00實到 2 人（晨間工具箱 2 人 [1, 1]）｜今日施作：待今日 15:00 回報明日範圍｜明日預計(0人)：待今日 15:00 回報明日範圍",
-      "cumulativeWorkers": 312,
-      "currentMonthWorkers": 283,
-      "currentMonthDays": 29,
-      "workDaysCount": 32,
+      "latestDate": "2026-11-30",
+      "latestRocDate": "115.11.30",
+      "todayWorkers": 10,
+      "toolboxWorkers": 3,
+      "report1500Workers": 10,
+      "photoBreakdown": "[1,1,1]",
+      "tomorrowPredictedWorkers": 10,
+      "tomorrowWorkScope": "3F廁所給水配管、1-2F管道間配管及補線、4F消防及電氣拉線 、外牆外氣罩位置核對",
+      "todayWorkScope": "待今日 15:00 回報明日範圍｜明日預計(10人)：3F廁所給水配管、1-2F管道間配管及補線、4F消防及電氣拉線 、外牆外氣罩位置核對",
+      "todayBadgeText": "15:00 回報已同步",
+      "todayTradeTag": "水電 *10 (15:00實到｜點名3人)",
+      "todaySubText": "115.11.30 15:00實到 10 人（晨間工具箱 3 人 [1,1,1]）｜今日施作：待今日 15:00 回報明日範圍｜明日預計(10人)：3F廁所給水配管、1-2F管道間配管及補線、4F消防及電氣拉線 、外牆外氣罩位置核對",
+      "cumulativeWorkers": 322,
+      "currentMonthWorkers": 0,
+      "currentMonthDays": 0,
+      "workDaysCount": 33,
       "dailyAvgWorkers": 9.8
     }
   },
-  "latestRocDate": "115.11.30",
+  "latestRocDate": "115.12.01",
   "liveEvents": [
     {
       "date": "2026-10-29",
@@ -987,9 +987,39 @@
       "workerTrades": "水電 2人 (工具箱點名 [1, 1] 共2張)",
       "badgeText": "晴 0mm・水電2人",
       "note": "今日施作：待今日 15:00 回報明日範圍｜明日預計(0人)：待今日 15:00 回報明日範圍"
+    },
+    {
+      "date": "2026-11-30",
+      "rocDate": "115.11.30",
+      "project": "桃園市八德區仁德國民小學新建校舍工程(第二期)",
+      "addr": "桃園市八德區豐德路",
+      "stationId": "C0C700",
+      "stationName": "八德觀測站",
+      "stationDistKm": 0.61,
+      "weatherState": "晴",
+      "category": "WEATHER_EXTENSION",
+      "rain24h": 0,
+      "rain1h": 0,
+      "windMs": 2,
+      "beaufort": 2,
+      "eligible": false,
+      "extDays": 0,
+      "pillClass": "pill-emerald",
+      "rules": [
+        "符合勞安標準（無勞安缺失）"
+      ],
+      "workerCount": 10,
+      "toolboxWorkers": 3,
+      "report1500Workers": 10,
+      "photoBreakdown": "[1,1,1]",
+      "tomorrowPredictedWorkers": 10,
+      "tomorrowScope": "3F廁所給水配管、1-2F管道間配管及補線、4F消防及電氣拉線 、外牆外氣罩位置核對",
+      "workerTrades": "水電 10人 (15:00回報實到 10人｜晨間工具箱點名 3人 [1,1,1]｜明日預計 10人)",
+      "badgeText": "晴 0mm・水電10人",
+      "note": "今日施作：待今日 15:00 回報明日範圍｜明日預計(10人)：3F廁所給水配管、1-2F管道間配管及補線、4F消防及電氣拉線 、外牆外氣罩位置核對"
     }
   ],
-  "driveFingerprint": "RR5dtlWsc4nu3MZUDH",
+  "driveFingerprint": "eYmwHKnSWF2Gf3GEix",
   "excelDriveFileId": "1sJiy0wDJAyDqJzBD39AX2PTbBiUWJNySX22APzI_7s8",
   "sourceRegistry": {
     "gongwuyunUrl": "https://docs.google.com/spreadsheets/d/1sJiy0wDJAyDqJzBD39AX2PTbBiUWJNySX22APzI_7s8/edit",
@@ -4954,8 +4984,8 @@
       "cronExpressionUtc": "0 16 * * *",
       "triggerFunctionName": "cron2400FourWayBoqReconcileAndSync_S3",
       "last2400SyncedAt": "2026-11-30 06:05:41",
-      "lastRealtimeVerifiedAt": "2026-11-30 06:08:05",
-      "nextScheduledSync": "2026-11-30 24:00:00"
+      "lastRealtimeVerifiedAt": "2026-12-01 00:04:42",
+      "nextScheduledSync": "2026-12-01 24:00:00"
     },
     "summaryCounts": {
       "ownerPeriodLatest": 5,
@@ -5055,38 +5085,6 @@
           "resultStatus": "抽查合格 (○)"
         },
         {
-          "docNo": "照片紀錄表_C08-F-1151104-1_B棟4F頂板及RF頂板預埋管_115.11.04",
-          "subfolder": "F",
-          "rocDate": "115.11.04",
-          "isoDate": "2026-11-04",
-          "floorZone": "4F頂板 / RF屋頂",
-          "workScope": "照片紀錄表_C08-F-1151104-1_B棟4F頂板及RF頂板預埋管_115.11.04",
-          "fileName": "照片紀錄表_C08-F-1151104-1_B棟4F頂板及RF頂板預埋管_115.11.04.pdf",
-          "fileId": "1WZ9lbJI65wyfOaYb-6wy8LFEHmkCVANN",
-          "fileUrl": "https://script.google.com/macros/s/AKfycbxRcVWuQzMEQWtGMd-PNqBr6ejcxjTvRLuxeRut38uwFFveHrPJDb6bbe3cRp4hkSXTsQ/exec?action=viewPdf&pdfId=1WZ9lbJI65wyfOaYb-6wy8LFEHmkCVANN",
-          "matchedBoqCode": "壹.甲.三.14.(1)~(3)",
-          "matchedBoqName": "消防系統設備工程 (火警PVC-E管、室內消防栓鍍鋅鋼管預埋)",
-          "boqAuditNote": "💡 第5期截止後新查驗 (B棟4F頂板/RF頂板消防管納入第6期計價)",
-          "billingFlag": "UNBILLED_READY",
-          "resultStatus": "抽查合格 (○)"
-        },
-        {
-          "docNo": "照片紀錄表_C08-E-1151104-1_B棟4F頂板及RF頂板預埋管_115.11.04",
-          "subfolder": "E",
-          "rocDate": "115.11.04",
-          "isoDate": "2026-11-04",
-          "floorZone": "4F頂板 / RF屋頂",
-          "workScope": "照片紀錄表_C08-E-1151104-1_B棟4F頂板及RF頂板預埋管_115.11.04",
-          "fileName": "照片紀錄表_C08-E-1151104-1_B棟4F頂板及RF頂板預埋管_115.11.04.pdf",
-          "fileId": "1Y8Fk47TOEjvVrOBLTYxD4gUuoUQoazg1",
-          "fileUrl": "https://script.google.com/macros/s/AKfycbxRcVWuQzMEQWtGMd-PNqBr6ejcxjTvRLuxeRut38uwFFveHrPJDb6bbe3cRp4hkSXTsQ/exec?action=viewPdf&pdfId=1Y8Fk47TOEjvVrOBLTYxD4gUuoUQoazg1",
-          "matchedBoqCode": "壹.甲.三.2.(54)~(68)",
-          "matchedBoqName": "照明電氣管線工程 (PVC-E管 16~100mm、EMT鋼管預埋與放樣)",
-          "boqAuditNote": "💡 第5期截止後新查驗 (RF頂板納入第6期業主計價)",
-          "billingFlag": "UNBILLED_READY",
-          "resultStatus": "抽查合格 (○)"
-        },
-        {
           "docNo": "C10-LV-1151104-1",
           "subfolder": "LV",
           "rocDate": "115.11.04",
@@ -5128,6 +5126,38 @@
           "fileName": "C10-E-1151104-1-B棟4F頂板及RF頂板.pdf",
           "fileId": "1zPEipf70M6lRYME7n0xc7dSCYjGBK9J6",
           "fileUrl": "https://script.google.com/macros/s/AKfycbxRcVWuQzMEQWtGMd-PNqBr6ejcxjTvRLuxeRut38uwFFveHrPJDb6bbe3cRp4hkSXTsQ/exec?action=viewPdf&pdfId=1zPEipf70M6lRYME7n0xc7dSCYjGBK9J6",
+          "matchedBoqCode": "壹.甲.三.2.(54)~(68)",
+          "matchedBoqName": "照明電氣管線工程 (PVC-E管 16~100mm、EMT鋼管預埋與放樣)",
+          "boqAuditNote": "💡 第5期截止後新查驗 (RF頂板納入第6期業主計價)",
+          "billingFlag": "UNBILLED_READY",
+          "resultStatus": "抽查合格 (○)"
+        },
+        {
+          "docNo": "照片紀錄表_C08-F-1151104-1_B棟4F頂板及RF頂板預埋管_115.11.04",
+          "subfolder": "F",
+          "rocDate": "115.11.04",
+          "isoDate": "2026-11-04",
+          "floorZone": "4F頂板 / RF屋頂",
+          "workScope": "照片紀錄表_C08-F-1151104-1_B棟4F頂板及RF頂板預埋管_115.11.04",
+          "fileName": "照片紀錄表_C08-F-1151104-1_B棟4F頂板及RF頂板預埋管_115.11.04.pdf",
+          "fileId": "1WZ9lbJI65wyfOaYb-6wy8LFEHmkCVANN",
+          "fileUrl": "https://script.google.com/macros/s/AKfycbxRcVWuQzMEQWtGMd-PNqBr6ejcxjTvRLuxeRut38uwFFveHrPJDb6bbe3cRp4hkSXTsQ/exec?action=viewPdf&pdfId=1WZ9lbJI65wyfOaYb-6wy8LFEHmkCVANN",
+          "matchedBoqCode": "壹.甲.三.14.(1)~(3)",
+          "matchedBoqName": "消防系統設備工程 (火警PVC-E管、室內消防栓鍍鋅鋼管預埋)",
+          "boqAuditNote": "💡 第5期截止後新查驗 (B棟4F頂板/RF頂板消防管納入第6期計價)",
+          "billingFlag": "UNBILLED_READY",
+          "resultStatus": "抽查合格 (○)"
+        },
+        {
+          "docNo": "照片紀錄表_C08-E-1151104-1_B棟4F頂板及RF頂板預埋管_115.11.04",
+          "subfolder": "E",
+          "rocDate": "115.11.04",
+          "isoDate": "2026-11-04",
+          "floorZone": "4F頂板 / RF屋頂",
+          "workScope": "照片紀錄表_C08-E-1151104-1_B棟4F頂板及RF頂板預埋管_115.11.04",
+          "fileName": "照片紀錄表_C08-E-1151104-1_B棟4F頂板及RF頂板預埋管_115.11.04.pdf",
+          "fileId": "1Y8Fk47TOEjvVrOBLTYxD4gUuoUQoazg1",
+          "fileUrl": "https://script.google.com/macros/s/AKfycbxRcVWuQzMEQWtGMd-PNqBr6ejcxjTvRLuxeRut38uwFFveHrPJDb6bbe3cRp4hkSXTsQ/exec?action=viewPdf&pdfId=1Y8Fk47TOEjvVrOBLTYxD4gUuoUQoazg1",
           "matchedBoqCode": "壹.甲.三.2.(54)~(68)",
           "matchedBoqName": "照明電氣管線工程 (PVC-E管 16~100mm、EMT鋼管預埋與放樣)",
           "boqAuditNote": "💡 第5期截止後新查驗 (RF頂板納入第6期業主計價)",
@@ -6451,8 +6481,8 @@
     "ownerValuationBoq": {
       "folderId": "1OWa1pfQmUAcRI81cLlV2wT2Y8tB9UDhH",
       "folderUrl": "https://drive.google.com/drive/folders/1OWa1pfQmUAcRI81cLlV2wT2Y8tB9UDhH",
-      "latestP5XlsFileId": "1XxFM2DxNB8QRFi9GZr8Warsi42W16q4U",
-      "latestP5XlsUrl": "https://script.google.com/macros/s/AKfycbxRcVWuQzMEQWtGMd-PNqBr6ejcxjTvRLuxeRut38uwFFveHrPJDb6bbe3cRp4hkSXTsQ/exec?action=viewPdf&pdfId=1XxFM2DxNB8QRFi9GZr8Warsi42W16q4U",
+      "latestP5XlsFileId": "1CAFeFwl8zvFKSJhvq_9n7HC0CD98hcPd",
+      "latestP5XlsUrl": "https://drive.google.com/file/d/1CAFeFwl8zvFKSJhvq_9n7HC0CD98hcPd/view",
       "systems": [
         {
           "boqCode": "壹.甲.三.1",
@@ -8968,8 +8998,8 @@
           "statusLabel": "四方核銷正常"
         }
       ],
-      "totalDriveFilesScanned": 181,
-      "latestPeriodDetected": 5
+      "totalDriveFilesScanned": 188,
+      "latestPeriodDetected": 6
     },
     "vendorBillingBoq": {
       "folderId": "1GdwccNDwPL9X1JZFgxODseQifHessr4M",
