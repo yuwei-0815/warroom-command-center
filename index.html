@@ -6050,13 +6050,13 @@ quickUpdateTodayHeadcountDirect: window.quickUpdateTodayHeadcountDirect
 <div class="glass-panel" onclick="openSubpageModal('modalNcrSafety');" style="margin-bottom:0 !important;padding:18px 20px !important;cursor:pointer;border-top:3px solid #8E5B72 !important;">
 <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
 <span id="homeKpiNcrTitleLabel_S80" style="font-size:0.76rem;font-weight:700;color:#475569;letter-spacing:0.02em;">品質缺失狀態</span>
-<span id="homeKpiNcrBadge_V163" style="font-size:0.7rem;font-weight:700;padding:2px 7px;border-radius:4px;background:#dbeafe;color:#1d4ed8;">結案率 100%</span>
+<span id="homeKpiNcrBadge_V163" style="font-size:0.7rem;font-weight:700;padding:2px 7px;border-radius:4px;background:#e2e8f0;color:#475569;">同步中…</span>
 </div>
 <div style="display:flex;align-items:baseline;gap:8px;">
-<span id="homeKpiNcrVal_V163" style="font-size:1.32rem;font-weight:800;color:#0f172a;font-family:'JetBrains Mono',monospace;;white-space:nowrap !important;color:#0d0d0d !important;">1 改善中 / 18 已結案</span>
+<span id="homeKpiNcrVal_V163" style="font-size:1.32rem;font-weight:800;color:#475569;font-family:'JetBrains Mono',monospace;;white-space:nowrap !important;">即時同步中…</span>
 </div>
 <div id="homeKpiNcrSub_V163" style="font-size:0.73rem;color:#64748b;margin-top:5px;line-height:1.4;">
-        品質缺失追蹤：#001~#019 全數已完成改善結案（#019 2F輕隔間配管 R213 已於 115.11.20 13:10 結案・結案率 100%）
+        正在連線《Line BOT(易興)》即時同步最新品質缺失（NCR）狀態…
       </div>
 </div>
 </div>
@@ -8122,7 +8122,7 @@ quickUpdateTodayHeadcountDirect: window.quickUpdateTodayHeadcountDirect
 </div>
 <div id="ledgerPaneNcr" style="display:none;">
 <div style="background:rgba(16,185,129,0.12);border:1px solid rgba(16,185,129,0.45);border-left:4px solid #10b981;border-radius:8px;padding:10px 14px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-<div id="ncrSummaryBannerText_V166" style="font-size:0.84rem;font-weight:800;color:var(--text-main);">✅ 【品質缺失 (NCR #001 ~ NCR-019) 全數改善完成同步】累計開立 <strong style="color:#0284c7;">19 件</strong> ｜ 目前改善中：<strong style="color:#10b981;">0 件</strong> ｜ 已完成改善結案：<strong style="color:#10b981;">19 件（結案率 100.0%）</strong> ｜ <span style="color:#0f172a;">發文基準：元順營造股份有限公司函（負責人：楊韻璇）</span></div>
+<div id="ncrSummaryBannerText_V166" style="font-size:0.84rem;font-weight:800;color:var(--text-main);">⏳ 正在連線雲端試算表即時同步最新品質缺失（NCR）狀態…</div>
 <span id="ncrLastSyncTimeTag_S113" style="font-size:0.74rem;font-weight:700;padding:3px 10px;border-radius:999px;background:#f4f4f5;color:#52525b;border:1px solid #e4e4e7;">更新時間：2026-11-29 09:30 (115.11.29)</span>
 </div>
 <div class="grid-2col" style="margin-bottom:0;">
@@ -39774,5 +39774,97 @@ window.reRenderActiveSettlementView_S95=function(){
 
 
 
+<!-- S10.59 NCR Pending Live-Sync Guard (prevents 0->2 flash before live warroomLiveJson resolves) -->
+<script id="s159NcrPendingSyncGuard">
+(function initS159NcrPendingLiveSyncGuard_() {
+  if (window.__S159_NCR_GUARD_READY__) return;
+  window.__S159_NCR_GUARD_READY__ = true;
+  window.__S159_NCR_LIVE_SYNCED__ = false;
+
+  function isR2Active_S159_() {
+    var activeP = (typeof window.getEffectiveActiveProj_ === "function")
+      ? window.getEffectiveActiveProj_()
+      : (window.activeProj || "桃園市八德區仁德國民小學新建校舍工程(第二期)");
+    var isR1 = (String(activeP).indexOf("第一期") !== -1 || String(activeP).indexOf("一期") !== -1);
+    var isYG = (String(activeP).search(/北訓|北區訓練|鶯歌/) !== -1);
+    return (!isR1 && !isYG);
+  }
+
+  function applyNcrPendingSyncUi_S159_() {
+    if (window.__S159_NCR_LIVE_SYNCED__ || !isR2Active_S159_()) return;
+    var elBadge = document.getElementById("homeKpiNcrBadge_V163");
+    var elVal = document.getElementById("homeKpiNcrVal_V163");
+    var elSub = document.getElementById("homeKpiNcrSub_V163");
+    var elBanner = document.getElementById("ncrSummaryBannerText_V166");
+    var elChip = document.getElementById("s2ChipD04Sub");
+    if (elBadge) {
+      elBadge.textContent = "同步中…";
+      elBadge.style.background = "#e2e8f0";
+      elBadge.style.color = "#475569";
+    }
+    if (elVal) {
+      elVal.textContent = "即時同步中…";
+      elVal.style.color = "#475569";
+    }
+    if (elSub) {
+      elSub.textContent = "正在連線《Line BOT(易興)》即時同步最新品質缺失（NCR）狀態…";
+    }
+    if (elBanner) {
+      elBanner.textContent = "⏳ 正在連線雲端試算表即時同步最新品質缺失（NCR）狀態…";
+    }
+    if (elChip) {
+      elChip.textContent = "即時同步 NCR 狀態中…";
+    }
+  }
+  window.applyNcrPendingSyncUi_S159_ = applyNcrPendingSyncUi_S159_;
+
+  var _prevApplyS2_159 = window.applyS2RealtimeSnapshot_;
+  if (typeof _prevApplyS2_159 === "function" && !_prevApplyS2_159.__s159Wrapped) {
+    var _wApplyS2_159 = function(snap) {
+      if (snap && snap.ok && snap.ncrSummary) {
+        window.__S159_NCR_LIVE_SYNCED__ = true;
+      }
+      return _prevApplyS2_159.apply(this, arguments);
+    };
+    _wApplyS2_159.__s159Wrapped = true;
+    window.applyS2RealtimeSnapshot_ = _wApplyS2_159;
+  }
+
+  var _prevApplyCloud_159 = window.applyRealtimePayloadFromCloud_V161;
+  if (typeof _prevApplyCloud_159 === "function" && !_prevApplyCloud_159.__s159Wrapped) {
+    var _wApplyCloud_159 = function(payload) {
+      if (payload && payload.ok && payload.ncrSummary) {
+        window.__S159_NCR_LIVE_SYNCED__ = true;
+      }
+      return _prevApplyCloud_159.apply(this, arguments);
+    };
+    _wApplyCloud_159.__s159Wrapped = true;
+    window.applyRealtimePayloadFromCloud_V161 = _wApplyCloud_159;
+  }
+
+  ["renderHomeFourCoreKpis_V163", "renderLiveNcrAndSafetyTables_V166", "syncChartRealtimeBadgeAndNcrKpi_S108_", "renderS2ExcelSourcesAndMatrix_"].forEach(function(fnName) {
+    var prevFn = window[fnName];
+    if (typeof prevFn === "function" && !prevFn.__s159Wrapped) {
+      var wrapped = function() {
+        var r = prevFn.apply(this, arguments);
+        if (!window.__S159_NCR_LIVE_SYNCED__) applyNcrPendingSyncUi_S159_();
+        return r;
+      };
+      wrapped.__s159Wrapped = true;
+      window[fnName] = wrapped;
+    }
+  });
+
+  applyNcrPendingSyncUi_S159_();
+  setTimeout(function() {
+    if (!window.__S159_NCR_LIVE_SYNCED__) {
+      window.__S159_NCR_LIVE_SYNCED__ = true;
+      try { if (typeof window.renderHomeFourCoreKpis_V163 === "function") window.renderHomeFourCoreKpis_V163(); } catch (_eF1) {}
+      try { if (typeof window.renderLiveNcrAndSafetyTables_V166 === "function") window.renderLiveNcrAndSafetyTables_V166(); } catch (_eF2) {}
+      try { if (typeof window.syncChartRealtimeBadgeAndNcrKpi_S108_ === "function") window.syncChartRealtimeBadgeAndNcrKpi_S108_(); } catch (_eF3) {}
+    }
+  }, 8000);
+})();
+</script>
 </body>
 </html>
