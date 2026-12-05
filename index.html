@@ -23927,11 +23927,11 @@ document.documentElement.setAttribute("data-release-version", "S2版");
     var needForce = Boolean(manualOpt);
     var qParams = "action=warroomLiveJson&hotReload=1&fast=1" + (needForce ? "&force=1" : "") + "&t=" + Date.now();
 
-    // Tier 2 & 3A: Master Bot GAS Web App (CORS -> JSONP, <350ms fast endpoint, 10s ceiling)
-    var chain = queryGasEndpointDualProtocol_(masterUrl, "GAS 雲端即時連線", qParams, 10000)
+    // Tier 2 & 3A: Master Bot GAS Web App (CORS -> JSONP, <350ms fast endpoint, 15s ceiling)
+    var chain = queryGasEndpointDualProtocol_(masterUrl, "GAS 雲端即時連線", qParams, 15000)
       .catch(function() {
         // Tier 3B: Bot B GAS Web App High-Availability Live Endpoint
-        return queryGasEndpointDualProtocol_(BOT_B_GAS_EXEC_URL, "機器人B GAS 即時連線", qParams, 10000);
+        return queryGasEndpointDualProtocol_(BOT_B_GAS_EXEC_URL, "機器人B GAS 即時連線", qParams, 15000);
       })
       .then(function(liveRes) {
         s35FirstLivePollPending = false;
