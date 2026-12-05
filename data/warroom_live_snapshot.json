@@ -1,8 +1,8 @@
 {
   "ok": true,
   "version": "S10.59_RENDE1_ALL_MEP_PROFIT_INDEX_AND_KAIFA_4ITEMS_SSOT",
-  "driveFingerprint": "S35F_b9dca083|S95M:1796451564808|S98VB:77:77:86000187",
-  "syncedAt": "2026-12-05 14:21:01",
+  "driveFingerprint": "S35F_b9dca083|S95M:1796451697518|S98VB:77:77:86000187",
+  "syncedAt": "2026-12-05 14:21:41",
   "latestDate": "2026-12-05",
   "excelDriveFileId": "1sJiy0wDJAyDqJzBD39AX2PTbBiUWJNySX22APzI_7s8",
   "d11Summary": {
@@ -26007,11 +26007,11 @@
     "auditedBy": "Gemini_S10.62_FullSync_And_0755_DeepMergeGuard",
     "status": "PASSED_ZERO_DISCREPANCY"
   },
-  "reconciledModulesUpdatedMs": 1796451564808,
+  "reconciledModulesUpdatedMs": 1796451697518,
   "reconciledModulesVersion": "S10.62",
-  "reconciledModulesUpdatedAt": "2026-12-05 14:19:18",
+  "reconciledModulesUpdatedAt": "2026-12-05 14:21:14",
   "reconciledModulesFileId": "148aTszKrPUqgSponBaN87VlhwzZMbWj7",
-  "updatedAt": "2026-12-05 14:19:18",
+  "updatedAt": "2026-12-05 14:21:14",
   "hotUpdateVersion": "S10.59",
   "materialBillingRegister": {
     "ok": true,
@@ -30986,7 +30986,7 @@
     "driveFolderUrl": "https://drive.google.com/drive/folders/1GdwccNDwPL9X1JZFgxODseQifHessr4M",
     "pendingFolderId": "1IB8SPE_4eZoGmBnpauL5O5fg6VrtcPFO",
     "pendingFolderUrl": "https://drive.google.com/drive/folders/1IB8SPE_4eZoGmBnpauL5O5fg6VrtcPFO",
-    "checkedAt": "2026-12-05 14:21:07",
+    "checkedAt": "2026-12-05 14:21:48",
     "checkedTimeHm": "14:21",
     "compareDimensions": [
       "檔案名稱 (fileName)",
@@ -32906,8 +32906,8 @@
   "s129TrackBActive": true,
   "grayZoneReviewQueue": {
     "schemaVersion": "S10.29_OPTION_A_DUAL_TRACK_V1",
-    "updatedAt": "2026-12-05 14:21:19",
-    "updatedIso": "2026-12-05T14:21:19+08:00",
+    "updatedAt": "2026-12-05 14:22:00",
+    "updatedIso": "2026-12-05T14:22:00+08:00",
     "mode": "OPTION_A_STABILITY_PRESET",
     "trackBConfig": {
       "dispatchChannel": "1S_NON_BLOCKING_LEASED_QUEUE",
@@ -32923,7 +32923,7 @@
   "s133MultiBotVerifierActive": true,
   "botVerificationQueueS133": {
     "schemaVersion": "S10.33_MULTIBOT_VERIFIER_AND_SUBAGENT_SAFETY_AUDIT",
-    "updatedAt": "2026-12-05 14:21:19",
+    "updatedAt": "2026-12-05 14:22:00",
     "pendingSubagentCount": 0,
     "mismatchCount": 0,
     "pendingManagerCount": 0,
