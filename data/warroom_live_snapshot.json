@@ -1,8 +1,8 @@
 {
   "ok": true,
   "version": "S10.59_RENDE1_ALL_MEP_PROFIT_INDEX_AND_KAIFA_4ITEMS_SSOT",
-  "driveFingerprint": "S35F_5d27c82c|S95M:1796601235406|S98VB:77:77:86000187",
-  "syncedAt": "2026-12-07 08:03:35",
+  "driveFingerprint": "S35F_f7609b00|S95M:1796601833772|S98VB:77:77:86000187",
+  "syncedAt": "2026-12-07 09:13:50",
   "latestDate": "2026-12-06",
   "excelDriveFileId": "1sJiy0wDJAyDqJzBD39AX2PTbBiUWJNySX22APzI_7s8",
   "d11Summary": {
@@ -20395,6 +20395,38 @@
       "__isAutoRolloverToday": false
     },
     {
+      "date": "2026-12-07",
+      "rocDate": "115.12.07",
+      "project": "桃園市八德區仁德國民小學新建校舍工程(第二期)",
+      "addr": "桃園市八德區豐德路",
+      "stationId": "C0C700",
+      "stationName": "八德觀測站",
+      "stationDistKm": 0.61,
+      "weatherState": "晴",
+      "category": "WEATHER_EXTENSION",
+      "rain24h": 0,
+      "rain1h": 0,
+      "windMs": 2,
+      "beaufort": 2,
+      "eligible": false,
+      "extDays": 0,
+      "pillClass": "pill-cyan",
+      "rules": [
+        "符合勞安標準（無勞安缺失）"
+      ],
+      "workerCount": 0,
+      "toolboxWorkers": 0,
+      "report1500Workers": null,
+      "photoBreakdown": "[]",
+      "tomorrowPredictedWorkers": 0,
+      "tomorrowScope": "",
+      "workerTrades": "水電 0人 (工具箱點名 [] 共1張｜標準回報：115.12.07 水電 *0)",
+      "badgeText": "晴 0mm・水電0人",
+      "note": "今日施作：4F補線、2-3F機房及廁所配管及改善、3F給水配管及試水、包柱排水施工、3F敗管處理、4F敗管處理、1F警衛室打石 樓梯消防出口位置修改",
+      "__fromLiveCloudDb": true,
+      "__isAutoRolloverToday": false
+    },
+    {
       "date": "2026-10-29",
       "rocDate": "115.10.29",
       "project": "桃園市八德區仁德國民小學新建校舍工程(第一期)",
@@ -20729,7 +20761,7 @@
   },
   "dynamicSyncMetaS75": {
     "isDynamicS75": true,
-    "computedAt": "2026-12-07 08:03:46",
+    "computedAt": "2026-12-07 09:14:07",
     "d11LiveScanned": true,
     "c10LiveScanned": true,
     "boqSheetLiveRead": true,
@@ -25952,11 +25984,11 @@
     "status": "PASSED_ZERO_DISCREPANCY",
     "changeNotes": "S10.63 凌晨防誤報與資料完整性修補：修正 D11/C10 PDF 份數灌水（58/60）、清除 4 筆 D11 待同步佔位符、重算 84 項 systemSummary（0 元誤差）、結案 115.12.05/12.06 CHK-03 誤報、保留 todayToolbox1206 原判"
   },
-  "reconciledModulesUpdatedMs": 1796601235406,
+  "reconciledModulesUpdatedMs": 1796601833772,
   "reconciledModulesVersion": "S10.62",
-  "reconciledModulesUpdatedAt": "2026-12-07 07:53:47",
+  "reconciledModulesUpdatedAt": "2026-12-07 08:03:47",
   "reconciledModulesFileId": "1RNd4Vk7PwovM8WH4jnzNO1niIDiavTkY",
-  "updatedAt": "2026-12-07 07:53:47",
+  "updatedAt": "2026-12-07 08:03:47",
   "hotUpdateVersion": "S10.59",
   "materialBillingRegister": {
     "ok": true,
@@ -30931,8 +30963,8 @@
     "driveFolderUrl": "https://drive.google.com/drive/folders/1GdwccNDwPL9X1JZFgxODseQifHessr4M",
     "pendingFolderId": "1IB8SPE_4eZoGmBnpauL5O5fg6VrtcPFO",
     "pendingFolderUrl": "https://drive.google.com/drive/folders/1IB8SPE_4eZoGmBnpauL5O5fg6VrtcPFO",
-    "checkedAt": "2026-12-07 08:03:47",
-    "checkedTimeHm": "08:03",
+    "checkedAt": "2026-12-07 09:14:08",
+    "checkedTimeHm": "09:14",
     "compareDimensions": [
       "檔案名稱 (fileName)",
       "修改日期 (modifiedTime)",
@@ -32851,8 +32883,8 @@
   "s129TrackBActive": true,
   "grayZoneReviewQueue": {
     "schemaVersion": "S10.29_OPTION_A_DUAL_TRACK_V1",
-    "updatedAt": "2026-12-07 08:03:59",
-    "updatedIso": "2026-12-07T08:03:59+08:00",
+    "updatedAt": "2026-12-07 09:14:21",
+    "updatedIso": "2026-12-07T09:14:21+08:00",
     "mode": "OPTION_A_STABILITY_PRESET",
     "trackBConfig": {
       "dispatchChannel": "1S_NON_BLOCKING_LEASED_QUEUE",
@@ -32868,7 +32900,7 @@
   "s133MultiBotVerifierActive": true,
   "botVerificationQueueS133": {
     "schemaVersion": "S10.33_MULTIBOT_VERIFIER_AND_SUBAGENT_SAFETY_AUDIT",
-    "updatedAt": "2026-12-07 08:03:59",
+    "updatedAt": "2026-12-07 09:14:21",
     "pendingSubagentCount": 0,
     "mismatchCount": 0,
     "pendingManagerCount": 0,
@@ -32996,12 +33028,14 @@
   "thinkingBudgetZeroOn25": true,
   "s156VertexExpressRouterActive": true,
   "s156Ncr0800OnlyPushGuard": true,
-  "s159PatchLevel": "S10.62",
+  "s159PatchLevel": "S10.64",
   "toolboxCumulativeReplyS158": true,
   "toolboxPpeReplyS158": true,
   "lockBypassMemoS158": true,
   "s159FastFlashSeedFix": true,
   "s159R2SubtextFix": true,
   "s162FlashPpeReverify": true,
-  "s162CrossDayHashGuard": true
+  "s162CrossDayHashGuard": true,
+  "s164AntiHangFlashLitePin": true,
+  "s164SaveBeforeVisionGuard": true
 }
