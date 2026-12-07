@@ -2,7 +2,7 @@
   "ok": true,
   "version": "S1版",
   "latestDate": "2026-12-07",
-  "syncedAt": "2026-12-08 00:05:49",
+  "syncedAt": "2026-12-08 00:07:21",
   "laborSummaryByProject": {
     "R2": {
       "project": "桃園市八德區仁德國民小學新建校舍工程(第二期)",
@@ -5227,7 +5227,7 @@
       "cronExpressionUtc": "0 16 * * *",
       "triggerFunctionName": "cron2400FourWayBoqReconcileAndSync_S3",
       "last2400SyncedAt": "2026-12-07 06:05:45",
-      "lastRealtimeVerifiedAt": "2026-12-08 00:06:11",
+      "lastRealtimeVerifiedAt": "2026-12-08 00:07:47",
       "nextScheduledSync": "2026-12-08 24:00:00"
     },
     "summaryCounts": {
